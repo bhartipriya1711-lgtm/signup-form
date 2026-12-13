@@ -1,0 +1,277 @@
+
+body{margin:0;
+    padding:0px;
+    background-color:white; 
+    max-height:790px;
+width:100%;
+ }
+
+img{
+    height:1000px;
+    width:700px;
+    position:relative;
+    top:-293px;
+    z-index:1;
+    display:block;
+    
+}
+.logo{
+    position:relative;
+    top:150px;
+    height:150px;
+    width:700px;
+     background-color: rgba(0,0,0,0.4); /* Halka white transparent */
+  backdrop-filter: blur(1px); /* Peeche ke background ko blur karega */
+    
+    z-index:10;
+    
+}
+.lo{
+    display:
+    position: relative;
+    left: 35%;
+    top: -150px;
+    height:120px;
+    width:100px;
+    
+}
+.odo{
+    position:relative;
+    left:50%;
+    top:20%;
+    font-size:80px;
+    font-family: norse;
+    color:white;
+}
+.login{
+    position:relative;
+    
+    z-index:10;
+    left:34.5%;
+top:-1280px;
+    background-color:whitesmoke;
+    height:100%;
+    width:61%;
+    padding: 70px 70px 70px 20px;
+}
+p{
+    position:relative;
+    left:3%;
+    top:10%;
+    margin-right:40%;
+    font-size:22px;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+form{
+    background-color:white; 
+    position:relative;
+    left:34.5%;
+    top:-1260px;
+width:95%;
+padding:0px 0px 30px 30px;
+height:100%;
+display:flex;
+flex-wrap:wrap;
+gap: 20px 40px;
+/*max-width:1165px;*/
+max-width:64%;
+box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+
+h1{
+    font-family: arial,helvetica,sans-serif;
+    font-size:27px;
+    color:rgb(53, 78, 53);
+    position:relative;
+    left:38%;
+    top:-1270px;
+    width:50%;
+
+
+    
+}
+label{
+    font-family: arial,helvetica,sans-serif;
+    font-size:15px;
+    color:rgb(100, 108, 100);
+    FONT-WEIGHT: BOLD;
+}
+.input{
+    display:flex;
+    flex-direction:column;
+    flex:1 1 40%;
+    position:relative;
+    top:10%;
+}
+input{
+    margin-top:10px;
+    padding: 10px;
+    border-radius:2px;
+    border:1px solid offwhite;
+    height: 20px;
+    width:40%;
+    font-size:17px;
+    transition: ;
+}
+
+input:focus{
+    outline: none;
+    border: 3px solid blue;
+    box-shadow: 0px 0px 4px rgb(124, 154, 246);
+}
+.button{
+    position:relative;
+    left:34.5%;
+    bottom: 1256px;
+    height:236px;
+    max-width:63.5%;
+    background-color:whitesmoke;
+    padding:30px 20px 30px  20px;
+}
+button{
+    background-color: rgb(73, 104, 64);
+    color:white;
+   font-size:17px;
+   font-family:Arial, Helvetica, sans-serif ;
+   padding:10px 7px 10px 7px;
+   width:200px;
+   height:50px;
+   border:none;
+   border-radius:5px;
+   position:relative;
+   left:30px;
+   top:20px;
+}
+footer{
+    position:relative;
+    left:20px;
+    top:50px;
+    font-size:18px;
+    font-weight:100;
+}
+.foot{
+    font-size:17px;
+    position:relative;
+    top:-35px;
+    left: 200px;
+    color:rgb(73, 104, 64);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*media querry*/
+@media  (max-width:400px){
+    body{
+        
+        max-width:393px;
+     /* max-height:1000px;*/
+        padding-top:0px;
+
+        background-color:white;
+        
+    }
+    img{
+        margin-right:200vh;
+        max-width:700px;
+        margin-right:0px;
+       position:relative;
+    
+        top:-230px;
+        bottom:150px;
+        max-height:700px;
+    }
+    .logo{
+        width:700px;
+        height:100px;
+        position:relative;
+        
+        
+        
+    }
+    .odo{
+        position:relative;
+        top:-2px;
+        
+    }
+    .lo{
+        max-height:100px;
+        width:100px;
+        position:relative;
+        left:
+        
+    }
+
+    .login{
+        position:relative;
+        top:-230px;
+        left:-30px;
+        width:640px;
+        max-height:28px;
+            background-color:whitesmoke;      
+    }
+    p{
+        position:relative;
+        bottom:55px;
+        left:40px;
+        font-size:13px;
+        width:300px;
+    }
+
+    footer{
+        position:relative;
+        top:-px;
+        height:1000px;
+        width:200px;
+        }
+    .button{
+        position:relative;
+        top:-243px;
+        left:-20px;
+        max-width:650px;
+        padding-right:700px;
+        
+    }
+
+    form{
+        width:650px;
+        position:relative;
+     top:-250px;
+    left:-1px;
+        bottom:100px;
+        background-color:white;     
+        height:350px;
+       max-width:700px;
+        padding-right:25px;
+        
+    }
+    .input{
+        max-width:500px;
+        max-height:80px;
+        background-color:;
+        gap:-2px;
+        position:relative;
+        
+    }
+    label{
+        position:relative;
+        top:-25px;
+    }
+    input{
+        height:10px;
+        position:relative;
+        top:-10px
+    }
+    h1{
+       background-color:white;
+        font-size:30px;
+        position:relative;
+        top:-240px;
+        left:-1px;
+        padding-left:30px;
+    }
+
+
+    
+}
